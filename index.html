@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truevistas – Scenic Landscapes, Viewpoints, Golden Hour and Responsible Travel</title>
+<meta name="description" content="Truevistas is a visual guide to the world's scenic landscapes: mountains, deserts, coasts, forests and waterfalls, with tips on golden hour, photography basics and travelling responsibly.">
+<!-- Allow Google crawlers (Search, Ads landing page review, AdSense) to read this page -->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="AdsBot-Google" content="index, follow">
+<meta name="Mediapartners-Google" content="index, follow">
+<meta name="theme-color" content="#0d2b36">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d2b36;--bg:#f5f9f9;--coral:#ff6f59;--gold:#f4c26b;--ice:#bfe9f0;--forest:#3a7d5c;--dusk:#b5517a;--mute:#4a6671;--line:#cfe0e3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',Arial,sans-serif;font-size:18px;line-height:1.7;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.logo{font-family:'Gloock',Georgia,serif;font-weight:400}
+h1,h2,h3{line-height:1.12}
+nav,summary,.lab{font-family:'Figtree',Arial,sans-serif}
+a{color:#c84a37}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header{background:var(--ink);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px;font-size:27px;color:#fff;text-decoration:none}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15.5px;font-weight:500}
+nav a{color:#cfe4ea;text-decoration:none}
+nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(180deg,#14476a 0%,#4f89a8 40%,#f7b27a 82%,#ffd9a3 100%);color:#fff;overflow:hidden}
+.hero .wrap{padding-top:64px;padding-bottom:10px}
+.lab{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;font-size:14px;padding:3px 14px;border-radius:30px;margin-bottom:16px}
+.hero h1{font-size:clamp(44px,7.4vw,92px);max-width:780px;text-shadow:0 2px 0 rgba(13,43,54,.25)}
+.hero p{margin-top:16px;max-width:540px;color:#fff3e6;font-size:19px}
+.hero svg.pano{display:block;width:100%;height:auto}
+section{padding:72px 0}
+.white{background:#fff}
+.head{max-width:640px;margin-bottom:36px}
+.head h2{font-size:clamp(32px,4.8vw,50px)}
+.head p{color:var(--mute);margin-top:10px}
+.vis{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.vista{border-radius:22px;overflow:hidden;background:#fff;border:2px solid var(--ink)}
+.vista svg{width:100%;height:auto;display:block}
+.vista div{padding:16px 22px 22px}
+.vista h3{font-size:26px}
+.vista em{font-style:normal;font-size:14.5px;font-weight:700;color:var(--forest)}
+.vista p{font-size:16.5px;color:var(--mute);line-height:1.6;margin-top:4px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.split svg{width:100%;height:auto;display:block;border-radius:22px;border:2px solid var(--ink)}
+.split h2{font-size:clamp(32px,4.6vw,46px);margin-bottom:12px}
+.split p{color:var(--mute);margin-bottom:10px}
+.cap{font-size:14px;color:var(--mute);margin-top:8px}
+.chk{list-style:none;margin-top:8px}
+.chk li{margin:10px 0;padding-left:34px;position:relative}
+.chk li:before{content:"";position:absolute;left:0;top:7px;width:20px;height:20px;border-radius:50%;background:var(--coral);border:2px solid var(--ink)}
+.seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border:2px solid var(--ink);border-radius:20px;overflow:hidden}
+.seasons div{padding:24px 20px;border-right:2px solid var(--ink)}
+.seasons div:last-child{border-right:0}
+.seasons svg{width:56px;height:56px}
+.seasons h3{font-size:24px;margin:4px 0}
+.seasons p{font-size:16px;line-height:1.55}
+.s1{background:#dff3d4}.s2{background:#fff0c4}.s3{background:#ffe0cc}.s4{background:#dcf0fa}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.rules div{background:var(--bg);border-left:6px solid var(--forest);padding:16px 20px;border-radius:0 16px 16px 0}
+.rules h3{font-size:22px}
+.rules p{font-size:16px;color:var(--mute);line-height:1.55}
+.dusk{background:var(--ink);color:#fff;text-align:center;padding:68px 0}
+.dusk h2{font-size:clamp(30px,5vw,48px);max-width:780px;margin:0 auto 12px}
+.dusk p{max-width:580px;margin:0 auto;color:#bcd5dc}
+details{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:14px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-size:19px;font-weight:700}
+details p{margin-top:8px;color:var(--mute);font-size:16.5px}
+.legal{background:var(--ice);padding:56px 0;border-top:2px solid var(--ink)}
+.legal article{max-width:800px}
+.legal h2{font-size:36px;margin-bottom:4px}
+.legal p{font-size:16.5px;color:#25505c;margin-top:10px}
+.upd{font-size:14px;color:var(--mute)}
+footer{background:var(--ink);color:#aecbd3;padding:30px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:#fff;margin-right:16px}
+@media(max-width:820px){.split{grid-template-columns:1fr}.seasons div{border-right:0;border-bottom:2px solid var(--ink)}section{padding:50px 0}.hero .wrap{padding-top:40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="tree" viewBox="0 0 100 100"><path d="M50 6L20 46h16L14 76h72L64 46h16z" fill="#3a7d5c" stroke="#0d2b36" stroke-width="3" stroke-linejoin="round"/><rect x="44" y="76" width="12" height="18" fill="#7a5233" stroke="#0d2b36" stroke-width="3"/></symbol>
+<symbol id="sun" viewBox="0 0 100 100"><circle cx="50" cy="50" r="24" fill="#ffd36a" stroke="#0d2b36" stroke-width="3"/><g stroke="#0d2b36" stroke-width="4" stroke-linecap="round"><path d="M50 8v12M50 80v12M8 50h12M80 50h12M20 20l8 8M72 72l8 8M80 20l-8 8M28 72l-8 8"/></g></symbol>
+<symbol id="cloud" viewBox="0 0 100 60"><path d="M24 54a16 16 0 0 1 2-32 22 22 0 0 1 42-4 18 18 0 0 1 8 36z" fill="#fff" stroke="#0d2b36" stroke-width="3"/></symbol>
+<symbol id="bird" viewBox="0 0 100 60"><path d="M4 40c16-30 30-26 46-6 16-20 30-24 46 6-18-12-32-8-46 8-14-16-28-20-46-8z" fill="#fff"/></symbol>
+<symbol id="cam" viewBox="0 0 100 100"><path d="M10 30h20l6-10h28l6 10h20v54H10z" fill="#e8eef0" stroke="#0d2b36" stroke-width="4" stroke-linejoin="round"/><circle cx="50" cy="56" r="20" fill="#bfe9f0" stroke="#0d2b36" stroke-width="4"/><circle cx="50" cy="56" r="8" fill="#0d2b36"/></symbol>
+<symbol id="leaf" viewBox="0 0 100 100"><path d="M14 80C10 40 40 14 88 12c2 44-22 74-60 72" fill="#7fd36a" stroke="#0d2b36" stroke-width="3"/><path d="M14 86C34 60 54 44 76 28" stroke="#0d2b36" stroke-width="3" fill="none"/></symbol>
+<symbol id="flake" viewBox="0 0 100 100"><g stroke="#0d2b36" stroke-width="5" stroke-linecap="round"><path d="M50 10v80M15 30l70 40M15 70l70-40"/></g><circle cx="50" cy="50" r="8" fill="#fff" stroke="#0d2b36" stroke-width="3"/></symbol>
+<symbol id="flower" viewBox="0 0 100 100"><g fill="#ff9ec0" stroke="#0d2b36" stroke-width="3"><circle cx="50" cy="28" r="14"/><circle cx="72" cy="46" r="14"/><circle cx="64" cy="72" r="14"/><circle cx="36" cy="72" r="14"/><circle cx="28" cy="46" r="14"/></g><circle cx="50" cy="52" r="11" fill="#ffd36a" stroke="#0d2b36" stroke-width="3"/></symbol>
+</defs>
+</svg>
+
+<header>
+<div class="wrap">
+<a class="logo" href="#top" aria-label="Truevistas home">
+<svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#f4c26b"/><path d="M4 78L30 38l16 22 12-18 38 36z" fill="#0d2b36"/><circle cx="68" cy="30" r="10" fill="#ff6f59"/></svg>
+Truevistas
+</a>
+<nav aria-label="Main"><a href="#places">Landscapes</a><a href="#light">Golden hour</a><a href="#photo">Photo basics</a><a href="#seasons">Seasons</a><a href="#care">Travel kindly</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#disclaimer">Disclaimer</a></nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="wrap">
+<span class="lab">A visual guide to scenic places</span>
+<h1>See the world the way it was meant to be seen.</h1>
+<p>Truevistas is a calm, picture-led guide to the world's great views: mountains, deserts, coasts, forests and waterfalls, plus simple ideas on light, photography and travelling kindly.</p>
+</div>
+<svg class="pano" viewBox="0 0 1200 330" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Panorama of a sunset sky over layered mountains, a lake and pine forest with birds">
+<circle cx="880" cy="170" r="78" fill="#ffe9b0"/>
+<use href="#bird" x="200" y="40" width="64" height="38"/><use href="#bird" x="290" y="70" width="44" height="26"/><use href="#bird" x="520" y="30" width="52" height="31"/>
+<use href="#cloud" x="100" y="110" width="150" height="90" opacity=".9"/><use href="#cloud" x="640" y="80" width="170" height="102" opacity=".9"/>
+<path d="M0 230L140 130 250 200 400 70 540 210 690 120 830 220 980 110 1100 190 1200 140V330H0z" fill="#7a6a9e"/>
+<path d="M0 270L120 200 240 250 380 170 520 255 670 190 820 262 970 190 1100 250 1200 210V330H0z" fill="#4c6a8e"/>
+<path d="M0 300C200 280 400 310 600 296s400-14 600 6V330H0z" fill="#3b86a8"/>
+<path d="M0 316C150 306 280 322 420 314s300-10 440 0 240 6 340-4V330H0z" fill="#2c6a86"/>
+<use href="#tree" x="30" y="236" width="80" height="80"/><use href="#tree" x="100" y="256" width="60" height="60"/><use href="#tree" x="1030" y="238" width="84" height="84"/><use href="#tree" x="1110" y="260" width="62" height="62"/>
+<path d="M740 306c30-4 60-2 90 0M780 318c20-3 40-2 60 0" stroke="#ffe9b0" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>
+</div>
+
+<section id="places">
+<div class="wrap">
+<div class="head"><h2>Six kinds of landscape worth knowing</h2><p>Each one is shaped by different forces, and each looks best in its own kind of light.</p></div>
+<div class="vis">
+<div class="vista"><svg viewBox="0 0 300 170" role="img" aria-label="Mountains reflected in a lake"><rect width="300" height="170" fill="#bfe9f0"/><use href="#sun" x="214" y="12" width="50" height="50"/><path d="M0 100L60 40l30 34 40-56 60 82 40-30 70 30z" fill="#6f87a8" stroke="#0d2b36" stroke-width="3" stroke-linejoin="round"/><path d="M60 40l-12 16 10-3 8 8zM130 18l-14 20 12-4 10 10z" fill="#fff"/><rect y="100" width="300" height="70" fill="#4aa0bd"/><path d="M60 110l30 20 40 20M150 110l40 30 60 20" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none"/></svg><div><h3>Mountain lakes</h3><em>Calm water · high peaks</em><p>Still dawn air turns a lake into a mirror, doubling the peaks above it.</p></div></div>
+<div class="vista"><svg viewBox="0 0 300 170" role="img" aria-label="Desert dunes at sunset"><rect width="300" height="170" fill="#ffd9a3"/><circle cx="210" cy="70" r="36" fill="#ff8a5b"/><path d="M0 120C50 80 100 100 150 118s100-30 150 0v52H0z" fill="#f2b36a" stroke="#0d2b36" stroke-width="3"/><path d="M0 150C60 120 120 140 180 150s90-20 120-10v30H0z" fill="#e39a52" stroke="#0d2b36" stroke-width="3"/></svg><div><h3>Desert dunes</h3><em>Warm sand · long shadows</em><p>Low sun carves ridges into soft lines and deep shade across the sand.</p></div></div>
+<div class="vista"><svg viewBox="0 0 300 170" role="img" aria-label="Sea cliffs with waves"><rect width="300" height="170" fill="#dcf0fa"/><use href="#cloud" x="30" y="20" width="80" height="48"/><use href="#sun" x="220" y="16" width="44" height="44"/><rect y="90" width="300" height="80" fill="#3b86a8"/><path d="M0 170V70l60-10 40 26 20 84z" fill="#9a8a78" stroke="#0d2b36" stroke-width="3" stroke-linejoin="round"/><path d="M110 120c14-10 26-10 40 0s26 10 40 0 26-10 40 0 26 10 40 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg><div><h3>Sea cliffs</h3><em>Open sky · crashing waves</em><p>Headlands give wide horizons, best on clear mornings with a safe distance from edges.</p></div></div>
+<div class="vista"><svg viewBox="0 0 300 170" role="img" aria-label="Misty pine forest"><rect width="300" height="170" fill="#dcebd3"/><use href="#tree" x="10" y="50" width="90" height="110"/><use href="#tree" x="80" y="70" width="70" height="90"/><use href="#tree" x="140" y="44" width="100" height="120"/><use href="#tree" x="220" y="70" width="70" height="90"/><rect y="90" width="300" height="22" fill="#fff" opacity=".55"/></svg><div><h3>Misty forests</h3><em>Tall trees · soft light</em><p>Mist and filtered sunbeams create layers of depth between the trunks.</p></div></div>
+<div class="vista"><svg viewBox="0 0 300 170" role="img" aria-label="Glacier and icebergs under a colourful sky"><rect width="300" height="170" fill="#24476a"/><circle cx="60" cy="40" r="2" fill="#fff"/><circle cx="200" cy="26" r="2" fill="#fff"/><path d="M0 70C70 20 140 90 210 40s70-10 90 4V0H0z" fill="#59d4b8" opacity=".55"/><rect y="104" width="300" height="66" fill="#1b3a58"/><path d="M40 108l30-46 30 46zM160 108l40-60 40 60z" fill="#e8f7fb" stroke="#0d2b36" stroke-width="3" stroke-linejoin="round"/></svg><div><h3>Ice and glaciers</h3><em>Cold blues · clear skies</em><p>Ice glows blue in shade, and clear, dark winter skies can reveal the northern lights.</p></div></div>
+<div class="vista"><svg viewBox="0 0 300 170" role="img" aria-label="Waterfall dropping from a cliff into a pool"><rect width="300" height="170" fill="#bfe3c3"/><path d="M0 0h300v60l-30 10-20-14-30 18-30-12-40 12-40-14-40 14-70-8z" fill="#6b8f6a" stroke="#0d2b36" stroke-width="3"/><path d="M120 66h50v70h-50z" fill="#fff" stroke="#0d2b36" stroke-width="3"/><path d="M130 70v62M146 70v62M160 70v62" stroke="#bfe9f0" stroke-width="4"/><ellipse cx="146" cy="142" rx="64" ry="14" fill="#4aa0bd" stroke="#0d2b36" stroke-width="3"/><use href="#leaf" x="14" y="100" width="40" height="40"/><use href="#leaf" x="250" y="104" width="38" height="38"/></svg><div><h3>Waterfalls</h3><em>Moving water · green banks</em><p>Cloudy days and shade suit them best, and spring melt often brings the strongest flow.</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="white" id="light">
+<div class="wrap">
+<div class="split">
+<svg viewBox="0 0 460 320" role="img" aria-label="Diagram of the sun's path across the day showing sunrise, golden hour, midday, golden hour and sunset"><rect width="460" height="320" fill="#dff1f6"/><rect y="244" width="460" height="76" fill="#3a7d5c"/><path d="M40 244C80 60 380 60 420 244" stroke="#0d2b36" stroke-width="4" fill="none" stroke-dasharray="3 10" stroke-linecap="round"/><path d="M40 244C54 190 74 150 100 124M420 244C406 190 386 150 360 124" stroke="#ff6f59" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/><use href="#sun" x="190" y="48" width="80" height="80"/><circle cx="48" cy="236" r="14" fill="#ff8a5b" stroke="#0d2b36" stroke-width="3"/><circle cx="412" cy="236" r="14" fill="#ff8a5b" stroke="#0d2b36" stroke-width="3"/><g font-family="Arial" font-size="14" fill="#0d2b36" font-weight="700"><text x="20" y="276">Sunrise</text><text x="380" y="276">Sunset</text><text x="196" y="154">Midday</text><text x="62" y="108" fill="#b8402e">Golden hour</text><text x="320" y="108" fill="#b8402e">Golden hour</text></g></svg>
+<div>
+<h2>Why golden hour looks so good</h2>
+<p>Shortly after sunrise and before sunset, the sun sits low and its light passes through more air. It turns warmer, softer and more directional, and shadows grow long.</p>
+<ul class="chk">
+<li>Midday light is high and harsh, with short, hard shadows.</li>
+<li>Low light adds colour, texture and depth to a view.</li>
+<li>The "blue hour" just after sunset gives cool, quiet tones.</li>
+<li>Check local sunrise and sunset times before you go.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="photo">
+<div class="wrap">
+<div class="split">
+<div>
+<svg viewBox="0 0 460 320" role="img" aria-label="Rule of thirds grid over a landscape with the sun on a crossing point and the horizon on a line"><rect width="460" height="320" fill="#ffd9a3"/><rect y="213" width="460" height="107" fill="#4c6a8e"/><path d="M0 213L90 130l60 60 80-90 90 100 60-50 50 50v40H0z" fill="#7a6a9e"/><circle cx="307" cy="107" r="30" fill="#ff8a5b"/><g stroke="#fff" stroke-width="3" opacity=".9"><path d="M153 0v320M307 0v320M0 107h460M0 213h460"/></g><g fill="#fff" stroke="#0d2b36" stroke-width="3"><circle cx="153" cy="107" r="7"/><circle cx="307" cy="107" r="7" fill="#ff6f59"/><circle cx="153" cy="213" r="7"/><circle cx="307" cy="213" r="7"/></g></svg>
+<p class="cap">Place the horizon on a line and the main subject on a crossing point.</p>
+</div>
+<div>
+<h2>Simple photo ideas for any view</h2>
+<p>You do not need expensive gear. A phone and a few habits are enough to capture what you saw.</p>
+<ul class="chk">
+<li>Use the rule of thirds instead of centring everything.</li>
+<li>Include something in the foreground to add depth.</li>
+<li>Keep the horizon straight.</li>
+<li>Wait a moment for the light, then take several shots.</li>
+<li>Put the camera down sometimes and just look.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="white" id="seasons">
+<div class="wrap">
+<div class="head"><h2>The seasons change the view</h2><p>The same place can look completely different across the year.</p></div>
+<div class="seasons">
+<div class="s1"><svg viewBox="0 0 100 100"><use href="#flower"/></svg><h3>Spring</h3><p>Fresh greens, blossoms and full waterfalls from melting snow.</p></div>
+<div class="s2"><svg viewBox="0 0 100 100"><use href="#sun"/></svg><h3>Summer</h3><p>Long days, clear passes and early starts to beat the heat.</p></div>
+<div class="s3"><svg viewBox="0 0 100 100"><use href="#leaf"/></svg><h3>Autumn</h3><p>Warm foliage, crisp air and soft, low light.</p></div>
+<div class="s4"><svg viewBox="0 0 100 100"><use href="#flake"/></svg><h3>Winter</h3><p>Snow, frost and quiet scenes, with extra care for cold and short days.</p></div>
+</div>
+</div>
+</section>
+
+<section id="care">
+<div class="wrap">
+<div class="head"><h2>Travelling kindly</h2><p>The best views stay beautiful when visitors treat them well.</p></div>
+<div class="rules">
+<div><h3>Stay on paths</h3><p>Keep to marked routes and behind barriers, especially near cliffs and edges.</p></div>
+<div><h3>Take nothing, leave nothing</h3><p>Carry your litter out and leave rocks, plants and shells where they are.</p></div>
+<div><h3>Give wildlife room</h3><p>Watch quietly from a distance and never feed animals.</p></div>
+<div><h3>Respect local places</h3><p>Follow local rules, sacred-site customs and the needs of people who live nearby.</p></div>
+<div><h3>Go beyond the crowd</h3><p>Visit at quieter times to ease pressure on popular viewpoints.</p></div>
+<div><h3>Plan for safety</h3><p>Check weather, access and daylight, and tell someone your plan.</p></div>
+</div>
+</div>
+</section>
+
+<section class="dusk">
+<div class="wrap"><h2>The best view is the one you take time to see</h2><p>Slow down, look up and let the landscape do the talking.</p></div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+<div class="head"><h2>Common questions</h2></div>
+<details><summary>When is the best time of day for a view?</summary><p>Early morning and late afternoon usually give the softest, warmest light, though clouds and mist can be beautiful too.</p></details>
+<details><summary>Do I need a professional camera?</summary><p>No. Modern phones capture wonderful scenes. Light, patience and framing matter more than equipment.</p></details>
+<details><summary>How can I avoid crowds at popular viewpoints?</summary><p>Visit on weekdays, outside peak seasons, or at sunrise. Lesser-known spots nearby can be just as lovely.</p></details>
+<details><summary>Does Truevistas give travel or safety advice?</summary><p>No. The site offers general information and inspiration only. Please read the Disclaimer below.</p></details>
+</div>
+</section>
+
+<section class="legal" id="policies">
+<div class="wrap">
+<article id="disclaimer">
+<h2>Disclaimer</h2>
+<p class="upd">Last updated: November 2, 2026</p>
+<p>The content on Truevistas is for general information, inspiration and education only. It is not professional travel, safety, navigation, medical, legal or financial advice, and it does not create any professional relationship between you and us. We do not sell, book or arrange travel.</p>
+<p>Travel and outdoor activity carry risks, including injury, weather changes, difficult terrain and wildlife. Access rules, conditions, seasons and safety warnings vary by place and change often. Always check official local sources and forecasts, follow signs and authorities, respect private and protected land, and use your own judgement.</p>
+<p>Landscape types and tips are general and may not apply to every location. Illustrations are generic and do not depict specific places. Any trademarks mentioned belong to their owners. You use this information at your own risk.</p>
+</article>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div>&copy; 2026 Truevistas. All rights reserved.</div>
+<div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="#disclaimer">Disclaimer</a></div>
+</div>
+</footer>
+</body>
+</html>
+
